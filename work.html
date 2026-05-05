@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | Juan Diego Aguilar</title>
+    <meta name="description" content="Explore creative work by Juan Diego Aguilar including photography, web design, and documentary film.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="nav-wrap">
+        <h1 class="logo">Juan Diego Aguilar</h1>
+
+        <nav class="nav-links" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="work.html">Work</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <section>
+        <h2 class="section-title">Selected Work</h2>
+
+        <div class="gallery-container">
+
+            <!-- PROJECT 1 -->
+            <article class="card">
+                <figure>
+                    <img src="assets/images/hero/andy2.jpg".jpg" alt="Graduation portrait shoot">
+                </figure>
+                <div class="card-content">
+                    <h3>Senior Graduation Shoot</h3>
+                    <p>
+                        A portrait series capturing a Texas Tech student’s journey and identity through bold, cinematic imagery.
+                    </p>
+                    <a href="case-studies/project-1.html" class="case-link">View Case Study →</a>
+                </div>
+            </article>
+
+            <!-- PROJECT 2 -->
+            <article class="card">
+                <figure>
+                    <img src="assets/images/rrm.jpg" alt="Magazine website project">
+                </figure>
+                <div class="card-content">
+                    <h3>Raider Red Meats Magazine</h3>
+                    <p>
+                        A fully written and coded digital article exploring a local TTU business through editorial storytelling and design.
+                    </p>
+                    <a href="case-studies/project-two.html" class="case-link">View Case Study →</a>
+                </div>
+            </article>
+
+            <!-- PROJECT 3 -->
+            <article class="card">
+                <figure>
+                    <img src="assets/images/Screenshot 2026-05-04 160324.png" alt="Documentary film project">
+                </figure>
+                <div class="card-content">
+                    <h3>Velvet Grove Documentary</h3>
+                    <p>
+                        Directed, produced, and edited a full-length documentary chronicling the rise and fall of a Lubbock band.
+                    </p>
+                    <a href="case-studies/project-three.html" class="case-link">View Case Study →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© All Rights Reserved 2026 Juan Diego Aguilar</p>
+</footer>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Juan Diego Aguilar</title>
+    <meta name="description" content="Learn more about Juan Diego Aguilar, a Creative Director focused on film, photography, and digital storytelling.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-wrap">
+        <h1 class="logo">Juan Diego Aguilar</h1>
+
+        <nav class="nav-links" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="work.html">Work</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+        <img src="assets/images/profile/headshot.jpg" alt="Juan Aguilar headshot" class="headshot">
+
+        <div>
+            <h2>About Me</h2>
+            <p>
+                I’m a Dallas-based creative working at the intersection of film, photography, and digital design. Graduating with a Bachelor of Arts in Creative Media Industries at Texas Tech University, I focus on building the technical and conceptual foundation needed to lead within the evolving creative landscape.
+            </p>
+
+            <p>
+                My work is driven by storytelling, whether its directing a documentary, capturing portrait photography, or designing digital experiences. I draw inspiration from my experiences traveling and love for all things creative, using visual media to translate those moments into compelling narratives.
+            </p>
+
+            <p>
+                As Chapter President of Pi Kappa Delta at Texas Tech, I’ve developed leadership skills that extend into my creative work. Communication-demanding tasks like directing teams, managing productions, and executing ideas from concept to completion. My goal is to lead commercial productions in photography and filmmaking, creating work that is both visually striking and culturally relevant.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2 class="section-title">Skills & Tools</h2>
+        <div class="skills-grid">
+            <div>Adobe Premiere Pro</div>
+            <div>Adobe After Effects</div>
+            <div>Adobe Photoshop / Lightroom / Classic</div>
+            <div>HTML / CSS</div>
+            <div>Production Equipment</div>
+            <div>Creative Direction</div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section>
+        <h2 class="section-title">Experience & Education</h2>
+
+        <div class="experience">
+            <h3>Texas Tech University</h3>
+            <p>Creative Media Industries</p>
+        </div>
+
+        <div class="experience">
+            <h3>Pi Kappa Delta – Chapter President</h3>
+            <p>Led Texas Tech’s Forensics Team, managing operations, communication, and leadership development.</p>
+        </div>
+
+        <div class="experience">
+            <h3>Freelance Creative Work</h3>
+            <p>Senior portraits, engagement photography, and independent media production.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© All Rights Reserved 2026 Juan Diego Aguilar</p>
+</footer>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

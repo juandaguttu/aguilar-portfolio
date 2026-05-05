@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Diego Aguilar | Creative Director</title>
+    <meta name="description" content="Creative Director portfolio showcasing photography, film, and digital work.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-wrap">
+        <h1 class="logo">Juan Diego Aguilar</h1>
+
+        <nav class="nav-links" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="work.html">Work</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="wrap">
+        <h2>Creative Director Specializing In Visual Experiences</h2>
+        <p>Photography, Storytelling, and Digital Design that connects culture, narrative, and emotion.</p>
+        <div class="hero-cta">
+            <a href="work.html" class="btn primary">View Work</a>
+            <a href="contact.html" class="btn secondary">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED WORK -->
+<main class="wrap">
+    <section>
+        <h2 class="section-title">Featured Work</h2>
+
+        <div class="gallery-container">
+
+            <article class="card">
+                <figure>
+                    <img src="assets/images/hero/andy.jpg" alt="Texas Tech CMI 2026 Senior Portrait">
+                </figure>
+                <div class="card-content">
+                    <h3>Photography</h3>
+                    <p>Capturing precious moments in time, securing memories for a lifetime</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/images/hero/Screenshot 2026-05-04 162409.png" alt="Screenshot of Custom-made Arc Raiders fantasy website">
+                </figure>
+                <div class="card-content">
+                    <h3>Web Design</h3>
+                    <p>Creating immersive digital experiences that blend aesthetics and functionality.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/images/hero/hoop.jpg" alt="Vibrant plant">
+                </figure>
+                <div class="card-content">
+                    <h3>Filmmaking</h3>
+                    <p>Exploring narrative, cinematography, and visual storytelling.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© All Rights Reserved 2026 Juan Diego Aguilar</p>
+</footer>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+
+hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

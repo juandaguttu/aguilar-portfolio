@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Juan Diego Aguilar</title>
+    <meta name="description" content="Contact Juan Diego Aguilar for photography, film, and digital creative services.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="nav-wrap">
+        <h1 class="logo">Juan Diego Aguilar</h1>
+
+        <nav class="nav-links" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="work.html">Work</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+</header>
+
+<main class="wrap">
+    <section class="contact-hero">
+        <h2>Contact</h2>
+        <p>Send a direct email to me for photography, filmmaking, storytelling, or digital design work.</p>
+
+        <div class="contact-grid">
+            <div class="contact-copy">
+                <p>
+                    I’m available for freelance projects, collaborations, and creative partnerships.
+                    Use this form to send a message directly to my inbox or email me at the address below.
+                </p>
+                <p>
+                    <strong>Email</strong><br>
+                    <a href="mailto:diego.aguilar120619@gmail.com">diego.aguilar120619@gmail.com</a>
+                </p>
+            </div>
+
+            <form class="contact-form" action="mailto:diego.aguilar120619@gmail.com" method="POST" enctype="text/plain">
+                <label>
+                    Full Name
+                    <input type="text" name="Name" required>
+                </label>
+                <label>
+                    Email Address
+                    <input type="email" name="Email" required>
+                </label>
+                <label>
+                    Subject
+                    <input type="text" name="Subject" required>
+                </label>
+                <label>
+                    Message
+                    <textarea name="Message" rows="6" required></textarea>
+                </label>
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© All Rights Reserved 2026 Juan Diego Aguilar</p>
+</footer>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
