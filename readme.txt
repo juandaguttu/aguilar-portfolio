@@ -21,7 +21,7 @@ This is a personal portfolio website for Juan Diego Aguilar, a Creative Director
 ## Setup Instructions
 
 1. **Clone or Download the Repository**:
-   - If using Git: `git clone https://github.com/yourusername/your-repo-name.git`
+   - If using Git: git clone "https://github.com/yourusername/your-repo-name.git"
    - Or download the ZIP and extract.
 
 2. **File Structure**:
@@ -31,16 +31,12 @@ This is a personal portfolio website for Juan Diego Aguilar, a Creative Director
    - `assets/video/`: Video files.
    - `case-studies/`: Project detail pages.
 
-3. **Local Development**:
-   - Open any HTML file in a browser (e.g., double-click index.html).
-   - For a local server, use tools like Live Server in VS Code or Python's `python -m http.server`.
-
-4. **Deployment to GitHub Pages**:
+3. **Deployment to GitHub Pages**:
    - Push to GitHub (see steps below).
    - Enable Pages in repository settings.
    - Site will be live at `https://yourusername.github.io/your-repo-name/`.
 
-5. **Dependencies**:
+4. **Dependencies**:
    - No external dependencies; pure HTML/CSS/JS.
    - Ensure images and videos are in the correct paths.
 
